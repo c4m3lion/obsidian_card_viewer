@@ -1,4 +1,4 @@
-package com.example.joplin_card_viewer
+package com.example.obsidian_card_viewer
 
 import io.flutter.embedding.android.FlutterActivity
 
